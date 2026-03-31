@@ -1,0 +1,19 @@
+.get {
+  margin: 1px;
+}
+
+.item {
+  display: flex;
+  border: solid 1px;
+}
+
+.item button {
+  height: 2em;
+  margin-top: 1em;
+  margin-left: 1em;
+}
+
+.same {
+  display: flex;
+  gap: 6px;
+}
